@@ -54,7 +54,7 @@ const CLIENT_CONFIG = {
   logoInitials: "DC",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJQyuvSHdDfDkRzx44RyEefn8",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Delhi+Chaap+Darbar+JK+Food+Corner+Near+JK+Hospital+Shirdipuram+Kolar+Rd+Bhopal+Madhya+Pradesh+462042",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
@@ -62,7 +62,7 @@ const CLIENT_CONFIG = {
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
-    "https://www.google.com/maps/search/?api=1&query=Delhi+Chaap+Darbar+JK+Food+Corner+Kolar+Rd+Bhopal+Madhya+Pradesh",
+    "",
   agencyName: "VR Max AI",
   agencyWhatsapp: "918700660097",
   agencyPhoneDisplay: "+91 87006 60097",
